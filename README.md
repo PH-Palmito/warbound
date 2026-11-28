@@ -42,3 +42,4 @@ Para validar a compilação sem abrir o jogo:
 
 - [Itens 5 e 6: manual de compilação, conclusão, autoavaliação e uso de IA](docs/relatorio-tecnico-3a-entrega-itens-5-6.pdf)
 
+- [Versão editável Word/Docs](docs/relatorio-tecnico-3a-entrega-itens-5-6.docx)
