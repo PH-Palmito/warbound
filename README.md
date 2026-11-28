@@ -37,3 +37,8 @@ Para validar a compilação sem abrir o jogo:
 ```powershell
 .\mvnw.cmd compile
 ```
+
+## Relatório técnico - 3ª entrega
+
+- [Itens 5 e 6: manual de compilação, conclusão, autoavaliação e uso de IA](docs/relatorio-tecnico-3a-entrega-itens-5-6.pdf)
+
