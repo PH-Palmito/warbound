@@ -6,6 +6,7 @@ import com.warbound.shared.remote.WarboundRemote;
 
 import java.rmi.registry.LocateRegistry;
 import java.rmi.registry.Registry;
+import java.util.concurrent.CountDownLatch;
 
 public final class ServerMain {
     private ServerMain() {
@@ -21,5 +22,8 @@ public final class ServerMain {
 
         System.out.printf("Servidor Warbound ativo em %s. Registry: %d | Serviço RMI: %d%n",
                 advertisedHost, RmiServerConfig.REGISTRY_PORT, RmiServerConfig.SERVICE_PORT);
+
+        // RMI's transport threads are daemon threads; keep the server process alive.
+        new CountDownLatch(1).await();
     }
 }
